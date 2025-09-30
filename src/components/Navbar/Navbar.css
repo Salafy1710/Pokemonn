@@ -1,0 +1,34 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  width: 100%;
+  height: 80px;
+  padding-left: 9px;
+  margin-top: -20px;
+  background-color: #ffcb05; /* kuning khas Pokemon */
+  display: flex;
+  justify-content: center;
+
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.navbar-logo {
+  height: 65px;
+  object-fit: contain;
+  transition: transform 0.2s ease-in-out;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.1);
+}

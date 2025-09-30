@@ -1,0 +1,23 @@
+.footer {
+  width: 100%;
+  background-color: #ffcb05; /* warna khas Pokemon */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto; /* biar nempel di bawah */
+  box-shadow: 0 -4px 6px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  bottom: 0;
+  left: 0;
+  position: fixed;
+}
+
+.footer-text {
+  margin: 0;
+  color: black;
+}
+
+.react {
+  color: #61dafb; /* warna React */
+  font-weight: bold;
+}
